@@ -1,4 +1,3 @@
-
 .hero{
     min-height: 550px;
     display: flex;
@@ -12,7 +11,7 @@
 }
 .hero-content h1{
     font-size: 48px;
-    line-height: 1,3;
+    line-height: 1.3;
     color: rgb(86, 21, 21);
     margin-bottom: 22px;
 }
@@ -29,16 +28,6 @@
     background-size: cover;
     border-radius: 20px;
 }
-
-@media (max-width: 700px)
-    .hero{
-        flex-direction: column;
-        text-align: center;
-        padding: 50px 6%;
-    }
-        .hero-image img{
-            height: 250px;
-        }
 html{
     scroll-behavior: smooth;
 }
@@ -62,9 +51,9 @@ color: #0e4853;
     padding: 0;
     box-sizing: border-box;
 }
-.body {
+body {
     font-family: Arial, Helvetica, sans-serif;
-background:linear-gradient(to right, #7966ad, #7e045b, #2b1270 );
+background:linear-gradient(to right, #7966ad, #9e4986, #7058b1 );
 color: rgb(220, 228, 228);
 min-height: 100vh;
 }
@@ -78,18 +67,6 @@ min-height: 100vh;
     border-radius: 5px;
     margin: 80px;
     cursor: pointer;
-}
-.main-header{
-   width: 92%;
-   margin: 30px;
-   padding: 18px 30px;
-   background: #d9dde0;
-   color: #fff0f5;
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   border-radius: 12px 12px 0 0;
-   box-shadow: 0 8px 25px rgb(rgb(172, 226, 84) rgb(49, 115, 215) rgb(194, 170, 34) / alpha);
 }
 .main-page{
     width: 92%;
@@ -233,5 +210,89 @@ font-size: 26px;
 .info-box a:hover {
     background: #793f69;
 }
-    
-
+@mwdia screen and (max-width: 700px) {
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .hero{
+        width: 100%;
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+        gap: 25px; 
+    }
+    .hero-content,
+    .hero-image{
+        width: 100%;
+        flex: none;
+    }
+    .hero-content h1{
+        font-size: 34px;
+        line-height: 1.3;
+    }
+    .hero-image img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+    .main-header{
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    .main-page{
+        width: 100%;
+        padding: 15px 10px;
+    }
+    .country-section{
+        width: 100%;
+        margin: 20px 0;
+        padding: 25px 15px;
+    }
+    .country-intro h2{
+        font-size: 30px;
+    }
+    .country-intro p{
+        font-size: 19px;
+        }
+        .featured-place{
+            height: 230px;
+        }
+        .featured-place img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .place-grid{
+            grid-temple-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .place{
+            height: 240px;
+        }
+        .place-info{
+            padding: 10px;
+        }
+        .search-container input,
+        .search-container select{
+            width: 100%;
+            max-width: 100%;
+        }
+        .bottom-section{
+            width: 100%;
+            margin: 20px 0;
+            padding: 25px 15px;
+            gap: 20px;
+        }
+        .info-box {
+            width: 100%;
+            padding: 25px;
+        }
+        .favourite{
+            position: static;
+            margin: 10px;
+        }
+}
