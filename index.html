@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-page">
+    <header class="main-header">
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <h1>Explore The World<span> One Journey At A Time</span></h1>
+                    <p>Discover breathtaking destinations,<br> explore amazing cultures,and create unforgetable memmories around the world. </p>
+                    <a href="#Turkiye" class="hero-btn">Start Exploring</a>
+                    <div id="destinations">
+                        <!--all your country section-->
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS0H72ML3GAOz61sH35J0WQgMKs42FcjHstQWA3Zxd59j8xIV_gwmejec&s=10" alt="Beautiful Travel Landscape!">
+                    <div class="search-container">
+                <input type="text" id="searchInput" placeholder="search destination...">
+                <select id="categoryFilter">
+                    <option value="all">All Destination</option>
+                    <option value="Turkiye">Turkiye</option>
+                    <option value="London">London</option>
+                    <option value="saudi">Saudi</option>
+                </select>
+                </div> 
+            <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Get in touch</a>
+            <div class="more-container">
+                <button id="moreBtn" class="more-btn">More</button>
+                <div id="moreMenu" class="dropdown-menu">
+                </div>
+            </div>
+            </nav>
+        </div> 
+            </section>
+            </div>
+            <section id="Turkiye" class="country-section">
+                <div class="country-intro">
+            <h2>Turkiye</h2>
+            <p>Discover the beauty of Turkiye,its history, amazing architectures, wonderful culture and breathtaking views.</p>
+            <button class="more-info">See more</button>
+            <div class="more-details" style="display: none;">
+                <p>Turkiyey is a fascinating country where history, culture,and natural beauty come together to create unforgetable memmories.<br>Istanbul is one of the world's most amazing cities because it streches across both Europe and Asia.
+History & Culture
+
+<br>• Deep antiquity: Home to Neolithic and ancient sites like Göbekli Tepe, Çatalhöyük, and Troy, as well as the Lydians (early coinage) and the Uluburun shipwreck off its coast.
+<br>• Modern republic: Proclaimed in 1923 under Mustafa Kemal Atatürk after the collapse of the Ottoman Empire; it is a member of NATO, the OECD, and the G20.
+<br>• Everyday life: Black tea (çay) is a staple—with very high per-person consumption—alongside hazelnuts (a major global export), kebabs, meze, and lokum.
+<br>• Traditions: Oil wrestling, football, and the 13th-century Mevlevi Whirling Dervish tradition rooted in Konya. </p>
+            </div>
+            <button id="saveAllBtn" class="favourite">Save</button>
+            <button id="showSavedBtn">My Saved Destinations</button>
+            <div id="savedDestinations"></div>
+        </div>
+        <div class="featured-place">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmlFv7oW0rbCjAF1X8H6RJxx29_RW0MUTqlLY3WaYiuw&s=10" alt="">
+            </div>
+            </div>    
+<!--two other destinations-->
+<div class="place-grid">
+    <div class="place">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq3H0HdGFSodvWUFa92VRAHg7cyySLCiVsY1-i8EZrV73QN4ntrH3QQm0&s=10">
+    <div class="place-info">
+   <h3>Cappoddocia</h3>
+   <p>Famous for it valley and hot air ballons.</p> 
+</div>
+</div>
+<div class="place">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwqBHRhfuFL4YwNaHWxEQQJG8duY9EOebQafDKKu6ut96QFoHzjCrWlXo&s=10" alt="just enjoy this amazing one.">
+    <div class="place-info">
+    <h3>Antalya</h3>
+    <p>Enjoy the great beaches and the largest city of Turkiye.</p>
+    </div>
+</div>
+</div>
+</section>
+<!--London-->
+<section id="London" class="country-section">
+    <div class="country-intro">
+    <h2>London</h2>
+    <p>London is the caoital and largest of England and the United Kingdom,<br>here u can visit some amazing places and enjoy your journey.</p>
+    <button class="more-info">See More</button>
+    <div class="more-details" style="display: none;">
+        <p>
+Culture & Everyday Quirks
+
+• 300+ languages: Residents speak more than 300 languages across the city, backed by over 170 museums (many free) and hundreds of bookshops.
+<br>• Not as rainy as its rep: Despite the gloomy reputation, London gets less annual rainfall than cities like New York, Rome, and Sydney.
+<br>• Zero longitude: The Prime Meridian runs through the Royal Observatory Greenwich, where you can straddle the Eastern and Western Hemispheres.
+<br>• Annual Norway tree: Since 1947, Norway has gifted London a Christmas tree each year to thank the UK for its WWII alliance.
+<br>• Urban wildlife: Expect over 10,000 foxes, flocks of parakeets around Kensington Gardens, and ravens kept at the Tower.</p>
+    </div>
+    <!--big ben featured image-->
+<div class="featured-place">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiocpt6dItjXk5QwAuPwPLhBUbxos7ytx8LhNlZ1l1eg&s=10">
+<div class="placce-info">
+<h2>Big Ben</h2>
+<p>See London's Famous clock tower!</p>
+</div>
+</div>
+<!--other destinations-->
+<div class="place-grid">
+    <div class="place">
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tower_Bridge%2C_aerial_view%2C_white_lights%2C_bridge_open.jpg/250px-Tower_Bridge%2C_aerial_view%2C_white_lights%2C_bridge_open.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
+<div class="place-info">
+    <h3>Tower Bridge</h3>
+    <p>Enjoy the beautiful brifge over the river Thames.</p>
+    </div>
+    </div>
+    <div class="place">
+        <img src="https://ichef.bbci.co.uk/news/480/cpsprodpb/23dc/live/6219a020-70c9-11f1-b1db-af71d47507d6.jpg.webp">
+        <div class="place-info">
+        <h3>Buckingham Place</h3>
+        <p>Discover the famous royal residence.</p>
+        </div>
+    </div>
+</section>
+<!--Saudi Arabia-->
+<section id="Saudi" class="country-section">
+    <div class="country-intro">
+    <h2>Saudi Arabia</h2>
+    <p>Saudi Arabia is a land deeply connected to faith, where Islamic history,siprituality, and devotion come together .</p>
+    <button class="more-info">See more</button>
+    <div class="more-details" style="display: none;">
+        <p>• No permanent rivers: It relies on desalination plants, underground aquifers, and dry riverbeds (wadis) rather than a natural river system.
+<br>• Home to the Rubʿ al-Khali: Also called the Empty Quarter, this vast sand desert spans roughly 650,000 square kilometers—with about 80% inside southern Saudi Arabia—and features dunes up to 250 meters tall.
+<br>• Massive oil reserves and exports: Since oil was discovered in 1938, it has held the world's second-largest oil reserves and stood as a leading global oil exporter.
+<br>• A very young, international population: Roughly half of the population is under 25, and foreign-born residents make up around 40%.
+<br>• Ancient rock-cut heritage: Regions like AlUla and Hegra preserve over 2,000-year-old sandstone tombs and desert archaeology, alongside UNESCO-recognized Arabic calligraphy.</p>
+    </div>
+<!--other destinations-->
+    <div class="featured-place">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSVk-RIQLQzsLUFnQyVgX69iCfLJp3ghH1XfSvjIgSXw&s=10">
+            <div class="place-info">
+            <h3>Makkah</h3>
+            <p>Makka is a place where millions of hearts find peace.Visit the holy Kaaba and Masjid al-Haram in Makka.</p>
+        </div>
+        </div>
+        <!--two other destinations-->
+<div class="place-grid">
+    <div class="place">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3FqYWnlgmaUvkJKMgoxqAiFI6ZaCLDGPFt0nr2l58JMgcLBaQEd3pP3E&s=10">
+    <div class="place-info">
+    <h3>Madinah</h3>
+    <p>Madinah is city of peace and bleesings,discover Al-Masjid an-Nawabi. </p>
+</div>
+</div>
+<div class="place">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLMKlmBEfVxEXmsC9l4fg9noMP9GZ__QKJsM2_rSxhPzPEAxbgIk0pR6B&s=10">
+    <div class="place-info">
+    <h3>Alula</h3>
+    <p>Explore ancient heritage and desert landscape.</p>
+</div> 
+</div>
+</div>
+</section>
+    </header>  
+    <script src="script.js"></script> 
+</body>
+<section class="bottom-section">
+    <div class="info-box" id="about">
+    <h2>About Us</h2>
+    <p>Welecome to Wanderly! We help you discover beautiful detinations around the world. Our goal is to make your travel dream come true.</p>
+    </div>
+<div class="info-box" id="contact">
+    <h2>Get In Touch</h2>
+    <p>Have a question or suggestions?<br> We would love to hear from you!<br> Feel free to contact us!</p>
+    <a href="mailto:hello@wanderly.com">Contact Us</a>
+    </div>
+</section>
+</html>
